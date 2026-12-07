@@ -1,0 +1,5 @@
+tag=build-20261207-093836
+install=https://yaomoer1111-oss.github.io/skydrop-adhoc/
+manifest=https://yaomoer1111-oss.github.io/skydrop-adhoc/manifest.plist
+ipa=https://github.com/yaomoer1111-oss/skydrop-adhoc/releases/download/build-20261207-093836/SkyDrop.ipa
+itms=itms-services://?action=download-manifest&url=https://yaomoer1111-oss.github.io/skydrop-adhoc/manifest.plist
